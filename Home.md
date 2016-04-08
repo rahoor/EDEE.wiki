@@ -8,5 +8,3 @@ The goal is to build Edee such that being human and living in local truth based 
 I just wrote all this without trying to make it look and flow perfect, a reflection of the fact that I have limited time and rely on your corrections and improvements as you will also rely on mine for us to jointly create a work of lasting beauty.  
 
 Soon to come is a folder structure commonly known to software developers along with pictures and engineering calculations that shows housing, energy, agriculture, and fuel for transportation can be achieved by designing scaleable Edees replacing the day to day grind of a post industrial society who's time has come.
-
-If you think it is too good to be true, you are probably right, if you think it is within reach, you are probably right too, we decide what is within reach, so lets decide together, that future free from the grips of fear, slavery, and oppression is within reach for us and our children, for generations to come.
