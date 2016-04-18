@@ -7,4 +7,4 @@ Soon to come is a folder structure commonly known to software developers along w
 
 # Sample Dome Design
 This is a sample design comprised of a dual dome and spiral ramp leading to upper levels.  The concept is inspired by the functionality that a buckey ball dome brings in ease of assembly.  In addition the dual dome not only provides an easy ramp construction to upper levels, but also reduces heat loss by interfering with the vertical flow of air within the dual wall enclosure.  
-![](https://picasaweb.google.com/lh/photo/gp2rMawUWN4FSVHnF-KRktMTjNZETYmyPJy0liipFm0?feat=directlink)
+![](https://lh3.googleusercontent.com/_Fp6KXL6DMcqLzcwxxooCj0PfA2g2tSWs4S6tHC-ko2sQE5LXXUFw4N3k2aqfd-ettZ_=w1280-h1024-rw-no)
