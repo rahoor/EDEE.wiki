@@ -4,3 +4,7 @@ Welcome to the EDEE wiki!
 The goal is to build local communities based on sustainability, maintainability, availability, and convenience.
 
 Soon to come is a folder structure commonly known to software developers along with pictures and engineering calculations that shows housing, energy, agriculture, and fuel for transportation can be achieved by designing scalable Edees replacing the day to day grind of a post industrial society who's time has come.
+
+# Sample Dome Design
+This is a sample design comprised of a dual dome and spiral ramp leading to upper levels.  The concept is inspired by the functionality that a buckey ball dome brings in ease of assembly.  In addition the dual dome not only provides an easy ramp construction to upper levels, but also reduces heat loss by interfering with the vertical flow of air within the dual wall enclosure.  
+![](https://picasaweb.google.com/lh/photo/gp2rMawUWN4FSVHnF-KRktMTjNZETYmyPJy0liipFm0?feat=directlink)
