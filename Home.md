@@ -9,7 +9,7 @@ Soon to come is a folder structure commonly known to software developers along w
 This is a sample design comprised of a dual dome and spiral ramp leading to upper levels.  The concept is inspired by the functionality that a buckey ball dome brings in ease of assembly.  In addition the dual dome not only provides an easy ramp construction to upper levels, but also reduces heat loss by interfering with the vertical flow of air within the dual wall enclosure.  
 ![](https://lh3.googleusercontent.com/_Fp6KXL6DMcqLzcwxxooCj0PfA2g2tSWs4S6tHC-ko2sQE5LXXUFw4N3k2aqfd-ettZ_=w1280-h1024-rw-no)
 
-## Revolving doors
+### Revolving doors
 Revolving doors allow entrance to the spiral rampway leading to upper floors as a means to reduce air infiltration. These revolving doors keep the trapped heat during the cold winter months and the cooler air during the hot summer days.  The heat in the summer is stored in the thermal mass below the structure using a liquid radiators artistically disguised as ponds and waterfalls.
 ![](https://lh3.googleusercontent.com/oqCfR_i-g1zgfugCwouEUZ6E-LprCxSxf5KzQuj_g57S9m2oytlDAtS-9dy0Z7p_K9uQ=w1280-h1024-rw-no)
 
