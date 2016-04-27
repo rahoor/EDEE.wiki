@@ -10,7 +10,7 @@ This is a sample design comprised of a dual dome and spiral ramp leading to uppe
 ![](https://lh3.googleusercontent.com/_Fp6KXL6DMcqLzcwxxooCj0PfA2g2tSWs4S6tHC-ko2sQE5LXXUFw4N3k2aqfd-ettZ_=w1280-h1024-rw-no)
 
 # Key Design Elements
-The concept focus on passive solar energy storage and improved insulation by design to retain the stored heat.  These can be summarized in four major categories
+The concept focus on passive solar energy storage and improved insulation by design to retain the stored heat.  These can be summarized into the below major categories
 ## Receive Thermal Energy
 This is done by allowing the direct sunlight to reach the area inside the dome and be absorbed by the structures and the soil directly beneath the large floor space.
 ## Transfer Heat Deep Below the Structure
