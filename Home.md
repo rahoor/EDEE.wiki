@@ -15,28 +15,38 @@ This is a sample design comprised of a dual dome and spiral ramp leading to uppe
 The concept focus on passive solar energy storage and improved insulation by design to retain the stored heat.  These can be summarized into the below major categories
 ## Receive Thermal Energy
 <a href="https://picasaweb.google.com/lh/photo/6VWVPQis2YTXSa-Px5INdNMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-RtWOXr_sKlo/VxRHVPq2skI/AAAAAAAAXzg/GZEdqMhxKG0kx5_uoUWA_RukpfqMCmTfACCo/s800/Garden_entry_rt.JPG" height="240" width="320" /></a>
+
 This is done by allowing the direct sunlight to reach the area inside the dome and be absorbed by the structures and the soil directly beneath the large floor space.
 ## Transfer Heat Deep Below the Structure
 <a href="https://picasaweb.google.com/lh/photo/xI_bUN5v-EAeR4tgv_Zh49MTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-ot29Dh1QLtI/SmfKwdOCcMI/AAAAAAAAXsg/vk3LrlgxKZYAxMcwLAOvFq_vwPzY4KwLwCCo/s800/rubble_foundation.jpg" height="619" width="587" /></a>
-The heat is then absorbed by the floor space and transferred using the deep below surface water filled labyrinth to depths far below the surface where it can be stored without losing the heat to the atmosphere.  The pond is only a small portion of the extensive deep labyrinth structure connected to it covering the entire floor space!  This ensures that even the hottest days in hot climates do not raise the temperature inside the structure but carry that valuable solar energy and save it deep inside the earth below the structure.  Heating and cooling is done without having to use fossil fuels using this approach.
+
+The heat is then absorbed by the floor space and transferred using the deep below surface water filled labyrinth to depths far below the surface where it can be stored without losing the heat to the atmosphere.  The pond is only a small portion of the extensive deep labyrinth structure connected to it covering the entire floor space!  
+<a href="https://picasaweb.google.com/lh/photo/oecEk0pbypYfwQ2EC6RX8dMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-dHcuy0U-6fo/VxRHc5Mf_fI/AAAAAAAAXzs/fn-KG8LivY00uObshN_B77Xvl479tH2pQCCo/s800/laybyrinth.jpg" height="357" width="337" /></a>
+
+This ensures that even the hottest days in hot climates do not raise the temperature inside the structure but carry that valuable solar energy and save it deep inside the earth below the structure.  Heating and cooling is done without having to use fossil fuels using this approach.
 <a href="https://picasaweb.google.com/lh/photo/KgskbXCqh8lAVhNTOEQHb9MTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-FHJToSEDa-c/Smfi61X1q0I/AAAAAAAAXss/ZlaDerec8PArCFPah-YtJNxk70L-IzxWwCCo/s800/Interior1-1.jpg" height="300" width="800" /></a>
+
 ## Store Heat Deep For Cold Weather 
-<a href="https://picasaweb.google.com/lh/photo/6YsKyw-ad-wZWqKTFamlZNMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-qOlldBjDIQs/SmfKthdxNlI/AAAAAAAAXsg/EUscp--7a3AJOsm8JfaJE_cD0iICHs31gCCo/s144/earth.jpg" height="66" width="144" /></a>
-Once the heat is transferred to the area deep below it is stored there at an R value of R24!  <a href="https://picasaweb.google.com/lh/photo/xI_bUN5v-EAeR4tgv_Zh49MTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-ot29Dh1QLtI/SmfKwdOCcMI/AAAAAAAAXsg/vk3LrlgxKZYAxMcwLAOvFq_vwPzY4KwLwCCo/s144/rubble_foundation.jpg" height="600" width="800"  /></a>
+<a href="https://picasaweb.google.com/lh/photo/JktC2015MA98P-fOh8toPdMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-S-jnns7oyu0/VxRHeU4c2lI/AAAAAAAAXzs/lxi6ZPM2DsEsgzEWMjQ7_ZOY6nk2dyFmgCCo/s800/ramp_start_interior.JPG" height="600" width="800" /></a>
+
+Once the heat is transferred to the area deep below it is stored there at an R value of R24!  
+
+<a href="https://picasaweb.google.com/lh/photo/6YsKyw-ad-wZWqKTFamlZNMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-qOlldBjDIQs/SmfKthdxNlI/AAAAAAAAXsg/EUscp--7a3AJOsm8JfaJE_cD0iICHs31gCCo/s800/earth.jpg" height="366" width="800" /></a>
+
 This ensures all the heat is retained and not released until it is needed during the cold winter months.
 
 ## Release Heat For Cold Weather
-<a href="https://picasaweb.google.com/lh/photo/8AC-YGkUf7-aEDZBXk4xhNMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-uVJIpCS2Wug/SmfIF2Xgr8I/AAAAAAAAXsk/fuc3DRFwwBgJuLGmEPI6Au1xfhgyid0aQCCo/s144/GardenEntryView.JPG" height="600" width="800"  /></a>
+<a href="https://picasaweb.google.com/lh/photo/Czh2dea8B_klxxaOq3WpVtMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-H1RQ8o3Vs6Y/SmfK1RsLLxI/AAAAAAAAXsg/kTjEMnbmGfo6uRs97Beu7GbkZHHqdljTQCCo/s800/daily_winter_temp.JPG" height="580" width="800" /></a>
+
 With the approaching colder seasons, the heat is release naturally when the inside EDEE temperatures decreases, drawing up the deep, high capacity heat storage below EDEE. 
-<a href="https://picasaweb.google.com/lh/photo/Czh2dea8B_klxxaOq3WpVtMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-H1RQ8o3Vs6Y/SmfK1RsLLxI/AAAAAAAAXsg/kTjEMnbmGfo6uRs97Beu7GbkZHHqdljTQCCo/s144/daily_winter_temp.JPG"height="600" width="800" /></a>
 
 ## Air Infiltration
-<a href="https://picasaweb.google.com/lh/photo/s2imtUzD8KeUt2n4oGMjdtMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-tTTlXtqUVH4/SmfH5boCOEI/AAAAAAAAXsk/-vTFjNFWR9QiQIbWA1YhjPMCkSeuz5z5gCCo/s144/entrance.JPG" height="600" width="800"  /></a>
 To keep the inside temperatures comfortable, air infiltration is minimized using sealed glass.  Revolving doors allow entrance to the spiral ramp-way leading to upper floors as a means to reduce air infiltration. These revolving doors keep the trapped heat during the cold winter months and the cooler air during the hot summer days.  The heat in the summer is stored in the thermal mass below the structure using a liquid radiators artistically designed into ponds and waterfalls.
+
 ![](https://lh3.googleusercontent.com/oqCfR_i-g1zgfugCwouEUZ6E-LprCxSxf5KzQuj_g57S9m2oytlDAtS-9dy0Z7p_K9uQ=w1280-h1024-rw-no)
 
 ## Air Exchange
-<a href="https://picasaweb.google.com/lh/photo/30IGn6LyFZS0yjoK_IsvmNMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-xjQJ-rqKfoY/SmfKvahT2II/AAAAAAAAXsg/FIVHIkEaL_4CaiHwOqsBZzMKUK0vLH-zQCCo/s144/HVAC.jpg" height="600" width="800"  /></a>
+<a href="https://picasaweb.google.com/lh/photo/30IGn6LyFZS0yjoK_IsvmNMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-xjQJ-rqKfoY/SmfKvahT2II/AAAAAAAAXsg/FIVHIkEaL_4CaiHwOqsBZzMKUK0vLH-zQCCo/s800/HVAC.jpg" height="443" width="800" /></a>
 The air is exchanged using the unique natural air filters on the perimeter allowing fresh air to come in and get filtered using natural water filtration.  The air leaving also goes through the same heat exchange to minimize heat loss.
 
 # Sample Architectural Views
@@ -45,4 +55,5 @@ The air is exchanged using the unique natural air filters on the perimeter allow
 <a href="https://picasaweb.google.com/lh/photo/2uQQvjZb-DFaenJTXIy5jNMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-FEckxX5mtzw/Smfj1maXlOI/AAAAAAAAXsk/QqtxV8HVWKY1eyqjwI7Od56aVGjBpDk6gCCo/s800/waterfall2-1.jpg" height="600" width="800" /></a>
 <a href="https://picasaweb.google.com/lh/photo/gHrqg3KQsIBI-r82ZuTNSdMTjNZETYmyPJy0liipFm0?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-F8XUh6YGgsE/VxRHXqZ_NOI/AAAAAAAAXz8/W6GAnrTWLqAAdToVVhG3sZdkW_ZJXbh2ACCo/s800/TopFloor.JPG" height="384" width="512" /></a>
 
-To be continued ...
+A collection of EDEE views can be found here on the EDEE image gallery.
+<table style="width:194px;"><tr><td align="center" style="height:194px;background:url(https://www.gstatic.com/pwa/s/v/lighthousefe_20160425.00_p0/transparent_album_background.gif) no-repeat left"><a href="https://picasaweb.google.com/113795331226902076333/EDEE?authuser=0&feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-xBNAYnXCgwU/SmfGZz822oE/AAAAAAAAXz8/5TGlY-HvfZk4LSYGAYq-fpb6O7V5LcyuACCoQAQ/s160-c/EDEE" width="160" height="160" style="margin:1px 0 0 4px;"></a></td></tr><tr><td style="text-align:center;font-family:arial,sans-serif;font-size:11px"><a href="https://picasaweb.google.com/113795331226902076333/EDEE?authuser=0&feat=embedwebsite" style="color:#4D4D4D;font-weight:bold;text-decoration:none;">EDEE</a></td></tr></table>
